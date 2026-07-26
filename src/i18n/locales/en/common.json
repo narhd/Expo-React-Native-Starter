@@ -1,0 +1,94 @@
+{
+  "app": {
+    "name": "Starter Kit",
+    "tagline": "Production-ready React Native app",
+    "version": "Version {{version}}",
+    "buildNumber": "Build {{number}}",
+    "description": "Built with Expo, Uniwind, and React Native Reusables"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "noResults": "No results found",
+    "pullToRefresh": "Pull to refresh",
+    "close": "Close"
+  },
+  "navigation": {
+    "home": "Home",
+    "search": "Search",
+    "profile": "Profile",
+    "settings": "Settings",
+    "reportGraphs": "Graphs",
+    "preferences": "Preferences",
+    "deviceInfo": "Device Info",
+
+    "post": "Post",
+    "onboarding":"Onboarding",
+    "test": "Test"
+
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "title": "App Theme",
+    "description": "Choose your preferred appearance"
+  },
+  "language": {
+    "title": "Language",
+    "description": "Select your preferred language"
+  },
+  "settings": {
+    "appearance": "Appearance",
+    "about": "About",
+    "info": "App Info",
+    "network": "Network",
+    "networkConnected": "{{type}} • Connected",
+    "networkDisconnected": "Disconnected",
+    "networkChecking": "Checking...",
+    "theme": "Theme",
+    "accentColor": "Accent Color",
+    "accentColorSheetTitle": "Accent Color",
+    "language": "Language",
+    "support": "Support",
+    "shareApp": "Share App",
+    "shareAppDescription": "Tell others about this app",
+    "shareMessage": "Check out this app!",
+    "supportFeedback": "Support & Feedback",
+    "supportFeedbackDescription": "Open a GitHub issue",
+    "developer": "Developer",
+    "developerDescription": "View portfolio",
+    "appIcon": "App Icon",
+    "appIconExpo": "Change to expo Icon",
+    "appIconDark": "Change to dark Icon",
+    "appIconReset": "Reset to Default Icon",
+    "toastAppIconUnavailable": "App icon change is only supported on Android.",
+    "toastAppIconUnavailableTitle": "Unsupported"
+  },
+  "search": {
+    "placeholder": "Search posts...",
+    "postCount": "{{count}} posts from jsonplaceholder.typicode.com",
+    "error": "Failed to load posts. Make sure you are connected to the internet.",
+    "noResults": "No posts match your search",
+    "startTyping": "Start typing to search posts"
+  },
+  "postDetail": {
+    "error": "Failed to load post.",
+    "backToSearch": "Back to search"
+  },
+  "preferences": {
+    "title": "Stored Preferences",
+    "empty": "No stored preferences found.",
+    "clearAll": "Clear All Storage",
+    "clearAllConfirm": "This will remove all stored preferences including auth tokens, theme, language, and onboarding state. App will need to restart.",
+    "cancel": "Cancel",
+    "clear": "Clear"
+  }
+}

@@ -1,0 +1,11 @@
+name: Create preview Builds For iOS
+
+branches: [main]
+
+jobs:
+  build_android:
+    name: Build iOS app
+    type: build
+    params:
+      platform: ios
+      profile: preview
